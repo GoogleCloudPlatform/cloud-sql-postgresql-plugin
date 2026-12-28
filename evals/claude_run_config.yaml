@@ -19,7 +19,7 @@ dataset_format: agent-format
 # Orchestrator Configuration
 orchestrator: agent
 model_config: /workspace/evals/claude_code_model.yaml
-simulated_user_model_config: /workspace/evals/gemini_2.5_pro_model.yaml
+simulated_user_model_config: /workspace/evals/gemini_3.8_flash_model.yaml
 
 # Runner Related Configs
 runners:
@@ -29,11 +29,11 @@ runners:
 scorers:
   # Qualitative (Judge-based)
   goal_completion:
-    model_config: /workspace/evals/gemini_2.5_pro_model.yaml
+    model_config: /workspace/evals/gemini_3.8_flash_model.yaml
   behavioral_metrics:
-    model_config: /workspace/evals/gemini_2.5_pro_model.yaml
+    model_config: /workspace/evals/gemini_3.8_flash_model.yaml
   skills_best_practices:
-    model_config: /workspace/evals/gemini_2.5_pro_model.yaml
+    model_config: /workspace/evals/gemini_3.8_flash_model.yaml
     skills_dir: /workspace/cloud-sql-postgresql/skills
 
   # Performance
